@@ -32,7 +32,7 @@ npm install
 Grab a free Gemini API key from aistudio.google.com/apikey and drop it into `.env`:
 
 ```
-GEMINI_API_KEY="your-key-here"
+
 ```
 
 Then:
